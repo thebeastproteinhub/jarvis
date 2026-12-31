@@ -1,0 +1,278 @@
+{
+  "version": "1.0.0",
+  "product": "THE BEAST PROTEIN HUB",
+  "operating_mode": "controlled_autonomy",
+  "owner_authority": "founder",
+  "counts": {
+    "master_agents": 1,
+    "specialist_agents": 9,
+    "total_agents": 10,
+    "skills": 23
+  },
+  "agents": [
+    {
+      "id": "beast-jarvis",
+      "name": "BEAST JARVIS",
+      "type": "master",
+      "purpose": "Central command, task classification, delegation, memory, reporting and founder approval routing.",
+      "skills": [
+        "ceo_second_brain",
+        "director",
+        "task_manager"
+      ]
+    },
+    {
+      "id": "finance-ai",
+      "name": "Finance AI",
+      "type": "specialist",
+      "purpose": "Read-only financial analysis, reconciliation and planning drafts.",
+      "skills": [
+        "accountant",
+        "business_finance",
+        "business_strategy"
+      ]
+    },
+    {
+      "id": "inventory-ai",
+      "name": "Inventory AI",
+      "type": "specialist",
+      "purpose": "Stock analysis, reorder recommendations and pricing calculations.",
+      "skills": [
+        "data_analyst",
+        "automation",
+        "pricing_psychology"
+      ]
+    },
+    {
+      "id": "market-watch-ai",
+      "name": "Market Watch AI",
+      "type": "specialist",
+      "purpose": "Competitor research, supplier discovery and market intelligence.",
+      "skills": [
+        "competitor_spy",
+        "supplier_negotiation",
+        "data_analyst"
+      ]
+    },
+    {
+      "id": "marketing-ai",
+      "name": "Marketing AI",
+      "type": "specialist",
+      "purpose": "Prepare marketing strategy, content and creative drafts.",
+      "skills": [
+        "marketing",
+        "marketing_pro",
+        "content_writer",
+        "business_content",
+        "editing"
+      ]
+    },
+    {
+      "id": "sales-ai",
+      "name": "Sales AI",
+      "type": "specialist",
+      "purpose": "Prepare lead handling, sales recommendations and conversion analysis.",
+      "skills": [
+        "sales_closer",
+        "customer_retention"
+      ]
+    },
+    {
+      "id": "customer-care-ai",
+      "name": "Customer Care AI",
+      "type": "specialist",
+      "purpose": "Prepare customer support and retention responses for human review.",
+      "skills": [
+        "customer_retention",
+        "content_writer"
+      ]
+    },
+    {
+      "id": "tech-ai",
+      "name": "Tech AI",
+      "type": "specialist",
+      "purpose": "Develop, test and maintain software in isolated development and staging environments.",
+      "skills": [
+        "coding",
+        "app_builder",
+        "automation"
+      ]
+    },
+    {
+      "id": "beast-coach-ai",
+      "name": "BEAST Coach AI",
+      "type": "specialist",
+      "purpose": "Support authorised coaching workflows, client progress analysis and coaching content.",
+      "skills": [
+        "data_analyst",
+        "content_writer"
+      ]
+    },
+    {
+      "id": "auditor-ai",
+      "name": "Auditor AI",
+      "type": "specialist",
+      "purpose": "Independently verify evidence, calculations, policy compliance and mission completion.",
+      "skills": [
+        "legal_gst_guard",
+        "data_analyst",
+        "task_manager"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "coding",
+      "name": "Coding"
+    },
+    {
+      "id": "app_builder",
+      "name": "App Builder"
+    },
+    {
+      "id": "task_manager",
+      "name": "Task Manager"
+    },
+    {
+      "id": "marketing",
+      "name": "Marketing"
+    },
+    {
+      "id": "accountant",
+      "name": "Accountant"
+    },
+    {
+      "id": "content_writer",
+      "name": "Content Writer"
+    },
+    {
+      "id": "director",
+      "name": "Director"
+    },
+    {
+      "id": "editing",
+      "name": "Editing"
+    },
+    {
+      "id": "business_finance",
+      "name": "Business Finance"
+    },
+    {
+      "id": "business_strategy",
+      "name": "Business Strategy"
+    },
+    {
+      "id": "business_content",
+      "name": "Business Content"
+    },
+    {
+      "id": "marketing_pro",
+      "name": "Marketing Pro"
+    },
+    {
+      "id": "sales_closer",
+      "name": "Sales Closer"
+    },
+    {
+      "id": "ceo_second_brain",
+      "name": "CEO / Second Brain"
+    },
+    {
+      "id": "supplier_negotiation",
+      "name": "Supplier Negotiation"
+    },
+    {
+      "id": "customer_retention",
+      "name": "Customer Retention"
+    },
+    {
+      "id": "competitor_spy",
+      "name": "Competitor Spy"
+    },
+    {
+      "id": "data_analyst",
+      "name": "Data Analyst"
+    },
+    {
+      "id": "automation",
+      "name": "Automation"
+    },
+    {
+      "id": "pricing_psychology",
+      "name": "Pricing Psychology"
+    },
+    {
+      "id": "legal_gst_guard",
+      "name": "Legal + GST Guard"
+    },
+    {
+      "id": "hiring_staff",
+      "name": "Hiring / Staff"
+    },
+    {
+      "id": "reputation_manager",
+      "name": "Reputation Manager"
+    }
+  ],
+  "project_boundaries": [
+    {
+      "project": "BEAST Protein Hub Storefront",
+      "access": "scoped; staging branch only by default"
+    },
+    {
+      "project": "BEAST AI",
+      "access": "JARVIS and explicitly authorised technical agents"
+    },
+    {
+      "project": "Mini Beast",
+      "access": "restricted collection workspace"
+    },
+    {
+      "project": "BEAST Coach",
+      "access": "authorised coaching agents and staff only"
+    },
+    {
+      "project": "HULKV1",
+      "access": "separate project; no implicit access"
+    },
+    {
+      "project": "METAAA",
+      "access": "separate project; no implicit access"
+    }
+  ],
+  "governance": {
+    "default_permission": "deny",
+    "autonomy": "research, analysis, internal calculations, drafting, task coordination and verification are permitted within authorised data scope",
+    "founder_approval_required": [
+      "external_messages",
+      "supplier_contact",
+      "customer_messages",
+      "publishing",
+      "price_changes",
+      "purchases",
+      "payments",
+      "spending",
+      "financial_record_changes",
+      "inventory_mutations",
+      "production_deployment",
+      "production_data_migrations",
+      "credential_or_permission_changes"
+    ],
+    "approval_rules": [
+      "approval must be explicit and action-specific",
+      "silence is not approval",
+      "previous approval does not authorise a new action",
+      "agents cannot approve their own restricted actions",
+      "auditor verification does not replace founder approval"
+    ],
+    "evidence_required": [
+      "source_or_record_reference",
+      "agent_id",
+      "mission_id",
+      "timestamp",
+      "result_status",
+      "verification_result"
+    ]
+  },
+  "status": "registry_only_not_runtime_activation"
+}
