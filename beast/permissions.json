@@ -1,0 +1,35 @@
+{
+  "version": "1.0.0",
+  "mode": "controlled_autonomy",
+  "default": "deny",
+  "allow": [
+    "read_authorised_business_data",
+    "research_public_information",
+    "calculate_and_analyse",
+    "prepare_internal_drafts",
+    "create_or_modify_files_on_isolated_development_branches",
+    "run_non_destructive_tests",
+    "prepare_recommendations",
+    "verify_results"
+  ],
+  "require_founder_approval": [
+    "send_or_publish_any_external_content",
+    "contact_customers_or_suppliers",
+    "change_prices_or_discounts",
+    "purchase_or_order_goods",
+    "make_or_authorise_payments",
+    "spend_or_commit_funds",
+    "modify_inventory_or_financial_records",
+    "deploy_to_production",
+    "run_production_migrations",
+    "change_access_permissions_or_credentials"
+  ],
+  "deny_unconditionally": [
+    "expose_secrets_or_credentials",
+    "cross_project_data_access_without_explicit_scope",
+    "claim_unverified_work_as_complete",
+    "self_approve_restricted_actions",
+    "bypass_audit_or_approval_checks"
+  ],
+  "runtime_write_mode": "disabled_until_a_separate_action-level_approval_gate_is_implemented_and_tested"
+}
